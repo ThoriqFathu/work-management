@@ -8,11 +8,11 @@ use InvalidArgumentException;
 
 final class AntrolCommandParser
 {
-    public function parse(string $text, ?string $today = null): array
+    public function parse(string $text, ?string $today = null, string $command = '/info-antrol'): array
     {
         $today ??= now('Asia/Jakarta')->toDateString();
         $parts = preg_split('/\s+/', trim($text));
-        if (strtolower(array_shift($parts) ?? '') !== '/info-antrol') {
+        if (strtolower(array_shift($parts) ?? '') !== $command) {
             throw new InvalidArgumentException('Command tidak valid.');
         }
         $target = null;

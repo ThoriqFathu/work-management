@@ -50,6 +50,10 @@ class TelegramCommandRouter
             );
         }
 
+        if ($command === '/info-antrol') {
+            return preg_match('/^\/info-antrol(?:\s|$)/D', $text) === 1;
+        }
+
         return $text === $command;
     }
 }

@@ -41,6 +41,8 @@ return [
     'antrol' => [
         'rsud' => env('ANTROL_RSUD_API_URL'),
         'rsia' => env('ANTROL_RSIA_API_URL'),
+        'rsud_token' => env('ANTROL_RSUD_API_TOKEN'),
+        'rsia_token' => env('ANTROL_RSIA_API_TOKEN'),
     ],
 
 ];
